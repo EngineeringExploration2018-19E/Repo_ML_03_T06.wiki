@@ -66,6 +66,8 @@ Guided missiles have a number of different system components:
 •	Flight system
 •	Engine
 
+components and sub components of missile
+
 **Expertise of different branches involved: **
 
 Computer engineers: They will help in automation programming which is very critical part of the project execution.[15]
