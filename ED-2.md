@@ -57,6 +57,7 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 
 
 **Concept 3**
+![missile tanker](![img-20180922-wa0043](https://user-images.githubusercontent.com/42517941/45914285-61b21a00-be60-11e8-828e-0feff15ae7c0.jpg))
 
 
 
