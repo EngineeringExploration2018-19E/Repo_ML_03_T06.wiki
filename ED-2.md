@@ -1,0 +1,76 @@
+Task 2.1: For the chosen need statement, write the problem definition 
+
+Design a missile launcher such that it should hit the pre defined target which is automated and the launching tank should travel in all terrain where the length of the missile launching should be less than the size of laptop and could be liftable by a normal person. Minimum range of the missile should be 7 feet, 4 missiles[ping pong balls] should be launched once such that the reloading time should be less than 2 minutes and minimum of 20 launcher could carry. Working duration of missile launching tank should be a minimum of 3 hours once when fully charged and it should be a rechargeable battery where the overall cost of the missile launcher should not exceed Rs.4000/-.
+
+Task 2.2: Write Use case diagram to represent the above system.
+
+
+
+
+Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+
+
+
+Task 2.4: List the inputs, outputs of the system and represent black box model 
+
+
+
+
+
+
+Task 2.5: Write the glass box representation of the above system
+
+
+
+Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
+
+
+
+Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+Concept 1
+
+
+
+
+
+
+
+
+
+
+Concept 2
+
+
+
+
+
+
+
+
+
+
+
+
+Concept 3
+
+
+
+
+
+
+
+
+
+
+
+Concept 4
+
+
+
+
+
+
+
+
+
+
