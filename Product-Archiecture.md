@@ -13,6 +13,7 @@ Step 2. **Clustering of associated functions and sub functions into module chunk
 
 
 **Component Hierarchy**
+
 ![component hierarchy](![screenshot 21](https://user-images.githubusercontent.com/42517941/45914215-63c7a900-be5f-11e8-8b82-c10424136d38.png))
 
 
