@@ -2,3 +2,4 @@
 
 ## Questions asked to client/users for arriving at objectives, functions and constraints.
 ![q 1](https://user-images.githubusercontent.com/42509899/45912890-94e7af80-be46-11e8-894a-e498fc94d46a.png)
+![amswev](https://user-images.githubusercontent.com/42509899/45913150-18a39b00-be4b-11e8-884e-b6a67f1c9040.png)
