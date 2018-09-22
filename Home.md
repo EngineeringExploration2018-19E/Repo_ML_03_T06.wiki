@@ -14,4 +14,25 @@
 ## Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair-wise comparision chart(PCC).
 ### 
+![4](https://user-images.githubusercontent.com/42509899/45913167-53a5ce80-be4b-11e8-93eb-bb2337c6affd.png)
+
+“Design a missile launcher which should be safe, affordable and user friendly”.
+
+##  Identify constraint
+1. Cost of the device should not exceed Rs.4000/-
+2. Missile launching device should not exceed 1.5kg.
+
+## Revised problem definition
+ “Design a missile launcher which should be safe , affordable and user friendly”. Cost of the launching device and exceed Rs.4000/- and weight of the device should not exceed 1.5kg.
+
+## Establish functions.
+1. Device should hit the pre defined target.
+2. It should reload the missile itself.
+3. It should give signal when the battery is low.
+4. The arm of the launcher should rotate 360 degree.
+
+## Revised problem definition
+“ Design an attractive and portable missile launcher which launcher which should hit pre defined target and reload by its own where the arm of the launcher show rotate 360 degree and it should give the signal when the battery is low and the cost should not exceed Rs.4000/-”
+
+
 
