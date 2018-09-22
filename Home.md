@@ -1,4 +1,4 @@
-  Design a missile launcher such that it hits the pre defined target.it should travel in all terrain and it should be portable. The length of the missile should vary between 15-30cm ,width should be between 15-20cm and height varies between 18-23cm. The weight of the tanker should vary between 1-1.5kg.The launcher should launch 5 missiles simultaneously and range of the missile should be minimum of 40cm. A space should also be there for the storage of 70 missiles. The launcher would not take more then a minute to reload. The batteries used  should be chargeable and working duration of the launcher should be a minimum of 3 hours. And all these features cost should vary between Rs.2000/- to Rs.4000/- 
+  Design a missile launcher such that it hits the pre defined target.It should travel in all terrain and it should be portable. The length of the missile should vary between 15-30cm ,width should be between 15-20cm and height varies between 18-23cm. The weight of the tanker should vary between 1000-1500gm.The launcher should launch 5 missiles consecutively and range of the missile should be minimum of 40cm. A space should also be there for the storage of 10 missiles. The launcher would not take more then a minute to reload. The batteries used  should be chargeable and working duration of the launcher should be a minimum of 3 hours. And all these features cost should vary between Rs.2000/- to Rs.4000/- 
 
 ## Questions asked to client/users for arriving at objectives, functions and constraints.
 ![q 1](https://user-images.githubusercontent.com/42509899/45912890-94e7af80-be46-11e8-894a-e498fc94d46a.png)
@@ -20,7 +20,9 @@ Priority among various objectives is set through a technique called pair-wise co
 
 ##  Identify constraint
 1. Cost of the device should not exceed Rs.4000/-
-2. Missile launching device should not exceed 1.5kg.
+2. Missile launching device should not exceed 1500gm.
+3. The launcher should work for minimum of 3 hours.
+4. The launcher sholud store minimum of 10 missiles
 
 ## Revised problem definition
  “Design a missile launcher which should be safe , affordable and user friendly”. Cost of the launching device and exceed Rs.4000/- and weight of the device should not exceed 1.5kg.
