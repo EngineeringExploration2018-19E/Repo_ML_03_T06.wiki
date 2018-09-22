@@ -32,7 +32,7 @@ Task 2.6: **Complete the morphological chart by exploring the other alternative 
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
 
 **Concept 1**
-
+![missile tanker](![img_20180921_232522 2](https://user-images.githubusercontent.com/42517941/45913810-f5cbb380-be57-11e8-8cc0-f302ad3ea74c.jpg))
 
 
 
