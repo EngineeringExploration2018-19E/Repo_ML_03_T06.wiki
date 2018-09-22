@@ -23,7 +23,7 @@ Task 2.4: List the inputs, outputs of the system and represent black box model
 
 
 Task 2.5: Write the glass box representation of the above system
-
+![glass box](![screenshot 17](https://user-images.githubusercontent.com/42517941/45913559-64a60e00-be52-11e8-860d-d0750049efee.png))
 
 
 
