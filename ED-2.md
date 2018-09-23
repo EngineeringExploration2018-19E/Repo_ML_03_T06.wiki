@@ -58,14 +58,6 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 
 **Concept 3**
 
-![missile launcher](![img-20180922-wa0043](https://user-images.githubusercontent.com/42517941/45914898-194b2a00-be69-11e8-82e1-4d45a8a5cd0b.jpg))
-
-
-
-
-
-
-
 **Concept 4**
 ![missile launcher](![img-20180922-wa0058](https://user-images.githubusercontent.com/42517941/45914916-69c28780-be69-11e8-8421-ef1a660b4766.jpg))
 
