@@ -6,11 +6,12 @@
 ## Requirements analysis
 ![answeeeeeeeeeee](https://user-images.githubusercontent.com/42509899/45931485-565c0d00-bf8c-11e8-936f-04aafa5e8f89.png)
 
+![3](https://user-images.githubusercontent.com/42509899/45931718-5c9fb880-bf8f-11e8-9545-579d56a4009b.png)
 ![1](https://user-images.githubusercontent.com/42509899/45931511-a4711080-bf8c-11e8-8a7d-f9e2c2c31bf2.png)
 
 
 
-![3](https://user-images.githubusercontent.com/42509899/45913166-4dafed80-be4b-11e8-839b-23ab13eaf724.png)
+
 
 
 ## Prioritize the identified design objectives
