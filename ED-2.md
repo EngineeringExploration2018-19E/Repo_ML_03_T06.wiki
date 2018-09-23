@@ -57,6 +57,11 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 
 
 **Concept 3**
+![20180923_083036 1](https://user-images.githubusercontent.com/42599289/45923829-3423aa00-bf0e-11e8-864f-6b9073dc69e4.jpg)
+## mechanism
+<img src="https://user-images.githubusercontent.com/42599289/45924001-5e776680-bf12-11e8-9d4f-fcdf9232c1a5.jpg" width="500" height="500"/> 
+<img src="https://user-images.githubusercontent.com/42599289/45924087-528ca400-bf14-11e8-86d0-bf945eebe794.jpg" width="500" height="500"/> 
+
 
 **Concept 4**
 ![missile launcher](![img-20180922-wa0058](https://user-images.githubusercontent.com/42517941/45914916-69c28780-be69-11e8-8421-ef1a660b4766.jpg))
