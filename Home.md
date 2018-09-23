@@ -4,7 +4,8 @@
 ![q 1](https://user-images.githubusercontent.com/42509899/45912890-94e7af80-be46-11e8-894a-e498fc94d46a.png)
 
 ## Requirements analysis
-![amswev](https://user-images.githubusercontent.com/42509899/45913150-18a39b00-be4b-11e8-884e-b6a67f1c9040.png)
+![answeeeeeeeeeee](https://user-images.githubusercontent.com/42509899/45931485-565c0d00-bf8c-11e8-936f-04aafa5e8f89.png)
+
 
 ![2](https://user-images.githubusercontent.com/42509899/45913162-48eb3980-be4b-11e8-9c4c-f169e37bc438.png)
 
