@@ -6,8 +6,9 @@
 ## Requirements analysis
 ![answeeeeeeeeeee](https://user-images.githubusercontent.com/42509899/45931485-565c0d00-bf8c-11e8-936f-04aafa5e8f89.png)
 
+![1](https://user-images.githubusercontent.com/42509899/45931511-a4711080-bf8c-11e8-8a7d-f9e2c2c31bf2.png)
 
-![2](https://user-images.githubusercontent.com/42509899/45913162-48eb3980-be4b-11e8-9c4c-f169e37bc438.png)
+
 
 ![3](https://user-images.githubusercontent.com/42509899/45913166-4dafed80-be4b-11e8-839b-23ab13eaf724.png)
 
