@@ -70,6 +70,11 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 Assign the weightage for the standard objective
 ###
 |objectives|weitage|
-|Safety|7|
-|Ease of use|
+|----------|-------|
+|Safety|8|
+|Ease of use|7|
+|Portability|8|
+|Use of standard parts|6|
+|Cost|7|
+
 
