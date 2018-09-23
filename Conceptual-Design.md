@@ -2,3 +2,6 @@
 ![20180923_083036 1](https://user-images.githubusercontent.com/42599289/45923829-3423aa00-bf0e-11e8-864f-6b9073dc69e4.jpg)
 ## mechanism
 <img src="https://user-images.githubusercontent.com/42599289/45924001-5e776680-bf12-11e8-9d4f-fcdf9232c1a5.jpg" width="500" height="500"/> 
+<img src="https://user-images.githubusercontent.com/42599289/45924001-5e776680-bf12-11e8-9d4f-fcdf9232c1a5.jpg" width="500" height="500"/> 
+
+
