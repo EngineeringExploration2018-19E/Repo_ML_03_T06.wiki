@@ -14,7 +14,12 @@
 ## Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair-wise comparision chart(PCC).
 ### 
-![4](https://user-images.githubusercontent.com/42509899/45913167-53a5ce80-be4b-11e8-93eb-bb2337c6affd.png)
+|Goals|Safety|Cost Efficient|User Friendly|Score|
+|-----|------|--------------|-------------|-----|
+|Safety|****|1|1|2|
+|Cost efficient|0|****|1|1|
+|User friendly|0|0|****|0|
+
 
 “Design a missile launcher which should be safe, affordable and user friendly”.
 
