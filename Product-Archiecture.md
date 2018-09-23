@@ -9,7 +9,7 @@ Steps to be followed for creating Product Architecture
 
 
 Step 2. **Clustering of associated functions and sub functions into module chunks **
-![clustering](![screenshot 20](https://user-images.githubusercontent.com/42517941/45914214-5a3e4100-be5f-11e8-85aa-b1af9bb7f7ef.png))
+![screenshot 27](https://user-images.githubusercontent.com/42509899/45932006-da65c300-bf93-11e8-9945-590d244ba144.png)
 
 
 **Component Hierarchy**
