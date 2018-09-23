@@ -6,13 +6,13 @@ Task 2.2: **Write Use case diagram to represent the above system.**
 ![Usecase diagram](![screenshot 23](https://user-images.githubusercontent.com/42517941/45925010-b5893580-bf2a-11e8-9b34-d6c86672f73e.png))
 
 Task 2.3: **Functional Structure (Write detailed system sub functions for each Usecase)**
-![functional structure](![screenshot 16](https://user-images.githubusercontent.com/42517941/45925031-203a7100-bf2b-11e8-80f1-176abe4725f6.png))
+
 
 
 
 Task 2.4: **List the inputs, outputs of the system and represent black box model **
 
-![black box](![screenshot 14](https://user-images.githubusercontent.com/42517941/45913545-1f81dc00-be52-11e8-938e-365153b452ce.png))
+![black box](![screenshot 16](https://user-images.githubusercontent.com/42517941/45925031-203a7100-bf2b-11e8-80f1-176abe4725f6.png))
 
 
 
