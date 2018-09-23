@@ -6,6 +6,7 @@ Task 2.2: **Write Use case diagram to represent the above system.**
 ![Usecase diagram](![screenshot 23](https://user-images.githubusercontent.com/42517941/45925010-b5893580-bf2a-11e8-9b34-d6c86672f73e.png))
 
 Task 2.3: **Functional Structure (Write detailed system sub functions for each Usecase)**
+![functional structure](![screenshot 15](https://user-images.githubusercontent.com/42517941/45925109-ec604b00-bf2c-11e8-8f5a-f816a604eb5b.png))
 
 
 
