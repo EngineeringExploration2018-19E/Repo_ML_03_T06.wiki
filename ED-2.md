@@ -24,7 +24,6 @@ Task 2.5: **Write the glass box representation of the above system**
 
 
 Task 2.6: **Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)**
-![morphological chart](![screenshot 18](https://user-images.githubusercontent.com/42517941/45913565-8c957180-be52-11e8-9697-0834f3484d6e.png))
 
 
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
