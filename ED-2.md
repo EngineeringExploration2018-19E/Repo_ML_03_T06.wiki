@@ -75,9 +75,11 @@ Assign the weightage for the standard objective
 |Use of standard parts|6|
 |Cost|7|
 
-## PUGH CHART
+##  
+PUGH CHART
 ###
 |objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|-------------|-------------|-------------|-------------|
 |Safety|  |  |  |  |
 |Portability|  |  |  |  |
 |use of Standard parts|  |  |  |  |
