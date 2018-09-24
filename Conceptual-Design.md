@@ -7,3 +7,10 @@
 ## conceptual design 2
 
 ![img_20180924_003933_837 1](https://user-images.githubusercontent.com/42509899/45931906-98884d00-bf92-11e8-8cab-bf21ea60a4c0.jpg)
+
+ ## Below are the identified and priortised objectives
+ * Safety
+* Ease of use
+* Portability
+*  Use of standard parts
+*  Cost
