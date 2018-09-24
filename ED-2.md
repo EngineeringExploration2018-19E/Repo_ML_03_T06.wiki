@@ -13,8 +13,7 @@ Task 2.3: **Functional Structure (Write detailed system sub functions for each U
 
 
 Task 2.4: **List the inputs, outputs of the system and represent black box model **
-
-![black box](![screenshot 16](https://user-images.githubusercontent.com/42517941/45925031-203a7100-bf2b-11e8-80f1-176abe4725f6.png))
+![BLACK BOX](![screenshot 34](https://user-images.githubusercontent.com/42517941/45975241-4c580e00-c061-11e8-8a50-6f4e06c23b91.png))
 
 
 
