@@ -76,12 +76,12 @@ PUGH CHART
 ###
 |objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety| (-)4 |  |  |  |
-|Portability|(-)7  |  |  |  |
+|Safety| |  (-)4 |  |  |
+|Portability|  |  (-)7|  |  |
 |use of Standard parts| (+)4 |  |  |  |
-|cost| (+)6 |  |  |  |
-|+Score|10  |  |  |  |
-|-Score|17  |  |  |  |
-|Total|3  |  |  |  |
+|cost|  | (+)6|  |  |
+|+Score||  | 10   |  |
+|-Score|  |17  |  |  |
+|Total|  | 3 |  |  |
 ##
 The best concept selected is 
