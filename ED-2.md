@@ -78,9 +78,9 @@ PUGH CHART
 |----------|-------------|-------------|-------------|-------------|
 |Safety| |  (-)4 |  |  |
 |Portability|  |  (-)7|  |  |
-|use of Standard parts| (+)4 |  |  |  |
+|use of Standard parts| | (+)4  |  |  |
 |cost|  | (+)6|  |  |
-|+Score||  | 10   |  |
+|+Score| | 10|   |  |
 |-Score|  |17  |  |  |
 |Total|  | 3 |  |  |
 ##
