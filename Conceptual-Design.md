@@ -11,8 +11,7 @@
 ![missile tanker](![img-20180925-wa0014](https://user-images.githubusercontent.com/42517941/45994299-99af9c00-c0b0-11e8-9886-480fdb426d00.jpg))
 
 ## conceptual design 4
-![missile tanker](![img_20180922_110142 2](https://user-images.githubusercontent.com/42517941/45995198-b6e66980-c0b4-11e8-9189-7947f018fc3b.jpg))
-
+![missile tanker](![img_20180921_232522 2](https://user-images.githubusercontent.com/42517941/46002603-21ef6a80-c0cc-11e8-9e10-b38779cacd29.jpg))
 
 
  ## Below are the identified and priortised objectives
