@@ -23,9 +23,14 @@ Functional Structure
 |Reloading of ping pong balls| -> reloads the missile after hitting the target|
 |                            | -> Waits for instruction from the user|
 
-Task 2.4: **List the inputs, outputs of the system and represent black box model **
-![BLACK BOX](![screenshot 34](https://user-images.githubusercontent.com/42517941/45975241-4c580e00-c061-11e8-8a50-6f4e06c23b91.png))
-
+ ##
+Inputs,outputs of the system and black box representation
+###
+|Inputs|Output|
+|------|------|
+| Electrical energy|Mechanical energy|
+|Ping pong ball as missile|Ping pong ball,Sound|
+|InstructionS|Movement of the launcher tank and arm|
 
 
 
