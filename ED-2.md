@@ -26,11 +26,11 @@ Functional Structure
  ##
 Inputs,outputs of the system and black box representation
 ###
-|Inputs|Output|
+|Inputs|Outputs|
 |------|------|
 | Electrical energy|Mechanical energy|
 |Ping pong ball as missile|Ping pong ball,Sound|
-|InstructionS|Movement of the launcher tank and arm|
+|Instructions|Movement of the launcher tank and arm|
 
 
 
