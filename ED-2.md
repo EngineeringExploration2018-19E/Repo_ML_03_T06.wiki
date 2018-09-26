@@ -6,11 +6,22 @@ Task 2.2: **Write Use case diagram to represent the above system.**
 ![USE CASE DIAGRAM](![screenshot 30](https://user-images.githubusercontent.com/42517941/45975239-4bbf7780-c061-11e8-9361-1fba61ebbf66.png))
 
 
-Task 2.3: **Functional Structure (Write detailed system sub functions for each Usecase)**
-![FUNCTIONAL STRUCTURE](![screenshot 33](https://user-images.githubusercontent.com/42517941/45975240-4c580e00-c061-11e8-8caa-981fa152f608.png))
-
-
-
+##
+Functional Structure
+###
+|User Case|Sub Functions|
+|---------|-------------|
+|User Initiation| -> Receives power from the battery|
+|               | -> Connects to the device|
+|               | -> Reads instruction from the user|
+|Movement of missile launcher| -> Asks instruction to move front,back,right,left|
+|                            | -> Sends instructions to actuators|
+|                            | -> Then the tanker moves|
+|Launching of ping pong balls| -> Loading of ping pong balls|
+|                            | -> Launching arm aims towards the target|
+|                            | -> Launching of projectile|
+|Reloading of ping pong balls| -> reloads the missile after hitting the target|
+|                            | -> Waits for instruction from the user|
 
 Task 2.4: **List the inputs, outputs of the system and represent black box model **
 ![BLACK BOX](![screenshot 34](https://user-images.githubusercontent.com/42517941/45975241-4c580e00-c061-11e8-8a50-6f4e06c23b91.png))
