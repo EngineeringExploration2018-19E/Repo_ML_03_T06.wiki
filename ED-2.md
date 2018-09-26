@@ -55,7 +55,7 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 
 
 **Concept 4**
-![missile launcher](![img-20180922-wa0058](https://user-images.githubusercontent.com/42517941/45914916-69c28780-be69-11e8-8421-ef1a660b4766.jpg))
+![MISSILE TANKER](![img_20180925_135928](https://user-images.githubusercontent.com/42517941/46058869-60436300-c17a-11e8-86de-a0c3d4c768c2.jpg))
 
 ##
 Assign the weightage for the standard objective
