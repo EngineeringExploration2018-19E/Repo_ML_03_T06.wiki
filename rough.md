@@ -1,8 +1,8 @@
 |User Case|Sub Functions|
 |---------|-------------|
 |User Initiation|  -> Receives power from the battery
-                |   -> Connects to the device
-                   -> Reads instruction from the user|
+ |               |   -> Connects to the device
+|                 |   -> Reads instruction from the user|
 |Movement of missile launcher| -> Asks instruction to move front,back,right,left|
 |----------------------------| -> Sends instructions to actuators|
 |----------------------------| -> Then the tanker moves|
