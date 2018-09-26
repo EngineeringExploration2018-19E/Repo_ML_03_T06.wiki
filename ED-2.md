@@ -16,7 +16,7 @@ Functional Structure
 |               | -> Reads instruction from the user|
 |Movement of missile launcher tank| -> Receives instruction to move front,back,right,left|
 |                            | -> Sends instructions to actuators|
-|                            | -> Then the tanker moves|
+|                            | -> Movement of the launching tanker|
 |Launching of ping pong balls| -> Loading of ping pong balls|
 |                            | -> Launching arm aims towards the target|
 |                            | -> Launching of projectile|
