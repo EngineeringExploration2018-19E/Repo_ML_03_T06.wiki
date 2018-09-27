@@ -33,6 +33,8 @@ Inputs,outputs of the system and black box representation
 |Ping pong ball as missile|Ping pong ball,Sound|
 |Instructions|Movement of the launcher tank and arm|
 
+![black box](![screenshot 47](https://user-images.githubusercontent.com/42517941/46161784-19518c80-c2a4-11e8-9b8d-b4a5c8bb76e6.png))
+
 
 
 Task 2.5: **Write the glass box representation of the above system**
