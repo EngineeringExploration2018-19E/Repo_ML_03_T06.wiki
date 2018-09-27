@@ -36,8 +36,7 @@ Inputs,outputs of the system and black box representation
 
 
 Task 2.5: **Write the glass box representation of the above system**
-![glass box](![img-20180925-wa0048 2](https://user-images.githubusercontent.com/42517941/46028705-ec1fa580-c10e-11e8-97a4-84bad6380207.jpeg))
-
+![glass box](![screenshot 47](https://user-images.githubusercontent.com/42517941/46161784-19518c80-c2a4-11e8-9b8d-b4a5c8bb76e6.png))
 
 Task 2.6: **Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)**
 ![MORPHOLOGICAL CHART](![screenshot 41](https://user-images.githubusercontent.com/42517941/46126498-22623f80-c24b-11e8-8c17-540808847234.png))
