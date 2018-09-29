@@ -45,8 +45,7 @@ Inputs,outputs of the system and black box representation
 glass box representation
 
  **Write the glass box representation of the above system**
-![glass box](![screenshot 47](https://user-images.githubusercontent.com/42517941/46161784-19518c80-c2a4-11e8-9b8d-b4a5c8bb76e6.png))
-
+![GLASS BOX](![screenshot 54](https://user-images.githubusercontent.com/42517941/46242123-2d030d00-c3e2-11e8-892a-a440e28b86fd.png))
 ##
 morphological chart
 
