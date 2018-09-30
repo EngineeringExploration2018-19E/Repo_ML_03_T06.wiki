@@ -67,7 +67,7 @@ Guided missiles have a number of different system components:
 •	Engine
 
 components and sub components of missile
-![compoents of sub components of missile](![screenshot 2](https://user-images.githubusercontent.com/42517941/45912931-4edf1b80-be47-11e8-8411-f916cb180dd5.png))
+![component of missile](![screenshot 3 png](https://user-images.githubusercontent.com/42517941/46257459-b5afa500-c4d7-11e8-8114-53e8c94480ab.png))
 
 **Expertise of different branches involved: **
 
