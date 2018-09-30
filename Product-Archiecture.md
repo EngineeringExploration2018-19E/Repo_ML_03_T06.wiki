@@ -5,7 +5,7 @@ The arrangement of functional elements into physical chunks which become the bui
 Steps to be followed for creating Product Architecture
 
 1. **Create the functional structure**
-![functional structure](![screenshot 52](https://user-images.githubusercontent.com/42517941/46191707-1db68d80-c316-11e8-882a-b187d0635be6.png))
+![FUNCTIONAL STRUCTURE](![screenshot 61](https://user-images.githubusercontent.com/42517941/46260035-ae4fc200-c4fe-11e8-8ed2-ecdb76431fc4.png))
 
 
 Step 2. **Clustering of associated functions and sub functions into module chunks **
