@@ -54,7 +54,7 @@ morphological chart
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
  
 
-![cpfue2remf56t3kbssvefy0d](https://user-images.githubusercontent.com/42599289/46432581-3c7cb000-c76c-11e8-8c6e-3ddcf7477bb3.jpg)
+![cpfue2remf56t3kbssvefy0d](https://user-images.githubusercontent.com/42599289/46432958-31764f80-c76d-11e8-8421-da6659d183b1.jpg)
 **Concept 1**
 
 
