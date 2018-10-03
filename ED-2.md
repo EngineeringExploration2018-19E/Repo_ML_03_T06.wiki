@@ -54,25 +54,8 @@ morphological chart
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
 
 **Concept 1**
-![MISSILE TANKER](![img_20180925_013556 2](https://user-images.githubusercontent.com/42517941/45978763-b9bc6c80-c06a-11e8-9930-7113a1b9a1fc.jpg))
-
-
-
-
-
-
 
 **Concept 2**
-![missile launcher](![img_20180921_232522 2](https://user-images.githubusercontent.com/42517941/46002603-21ef6a80-c0cc-11e8-9e10-b38779cacd29.jpg))
-
-
-
-
-
-
-
-
-
 
 **Concept 3**
 ![20180923_083036 1](https://user-images.githubusercontent.com/42599289/45923829-3423aa00-bf0e-11e8-864f-6b9073dc69e4.jpg)
