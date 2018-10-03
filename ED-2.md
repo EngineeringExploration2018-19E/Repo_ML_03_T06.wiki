@@ -52,8 +52,9 @@ morphological chart
  **Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)**
 ![MORPHOLOGICAL CHART](![screenshot 41](https://user-images.githubusercontent.com/42517941/46126498-22623f80-c24b-11e8-8c17-540808847234.png))
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
+ 
 
-![cpfue2remf56t3kbssvefy0d](https://user-images.githubusercontent.com/42599289/46431839-72209980-c76a-11e8-9eb5-56c185b3a101.jpg)
+![cpfue2remf56t3kbssvefy0d](https://user-images.githubusercontent.com/42599289/46432581-3c7cb000-c76c-11e8-8c6e-3ddcf7477bb3.jpg)
 **Concept 1**
 
 
