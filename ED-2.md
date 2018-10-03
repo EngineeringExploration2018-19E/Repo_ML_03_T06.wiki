@@ -53,11 +53,17 @@ morphological chart
 ![MORPHOLOGICAL CHART](![screenshot 41](https://user-images.githubusercontent.com/42517941/46126498-22623f80-c24b-11e8-8c17-540808847234.png))
 Task 2.7: **In the above table draw the selection path showing the concepts Draw the four conceptual models below.**
 
+![cpfue2remf56t3kbssvefy0d](https://user-images.githubusercontent.com/42599289/46431839-72209980-c76a-11e8-9eb5-56c185b3a101.jpg)
 **Concept 1**
 
+
+![trf5jw8h8leacturlxud305b](https://user-images.githubusercontent.com/42599289/46432051-e9eec400-c76a-11e8-9457-1cd343f08b2d.jpg)
 **Concept 2**
 
+
+![yckfv4tc7hw5ttrshd1kfm2b](https://user-images.githubusercontent.com/42599289/46432175-36d29a80-c76b-11e8-8747-726078a4cf05.jpg)
 **Concept 3**
+
 ![20180923_083036 1](https://user-images.githubusercontent.com/42599289/45923829-3423aa00-bf0e-11e8-864f-6b9073dc69e4.jpg)
 ## mechanism
 <img src="https://user-images.githubusercontent.com/42599289/45924001-5e776680-bf12-11e8-9d4f-fcdf9232c1a5.jpg" width="500" height="500"/> 
