@@ -102,6 +102,7 @@ The best concept selected is -- Concept 4
 
 ##
 **Justification**
+###
 |design idea no.|objective|score given| justification|
 |----------------|--------|-----------|--------------|
 |1| safety|0 |datum | |
