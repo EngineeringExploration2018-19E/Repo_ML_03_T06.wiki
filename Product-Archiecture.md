@@ -71,6 +71,10 @@ step 3: **Component Hierarchy**
 |               |energy     |                        |                           |                           |
 |               |spatial    |                        |                           |                           | 
 
+## Clustering
+
+
+## Geometric layout
 
 
 
