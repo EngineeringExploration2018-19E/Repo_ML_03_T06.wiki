@@ -22,8 +22,11 @@ step 3: **Component Hierarchy**
 
 ## List of sub-systems
 1)User initiation
+
 2)Movement of missile launcher
+
 3)Launching of ping pong ball
+
 4)Reloading of ping pong ball
 
 ## Interaction between sub-systems
