@@ -27,6 +27,7 @@ step 3: **Component Hierarchy**
 4)Reloading of ping pong ball
 
 ## Interaction between sub-systems
+
 1)User initiation
 ###
 |User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
@@ -35,6 +36,42 @@ step 3: **Component Hierarchy**
 |               |data       |                        |                           |                           |
 |               |energy     |                        |                           |                           |
 |               |spatial    |                        |                           |                           | 
+
+2)Movement of launcher
+###
+|Movement of launcher|        |User initiation         |Launching of ping pong ball|Reloading of ping pong ball|
+|---------------|-----------|------------------------|---------------------------|---------------------------|
+|               |material   |                        |                           |                           |
+|               |data       |                        |                           |                           |
+|               |energy     |                        |                           |                           |
+|               |spatial    |                        |                           |                           | 
+
+
+1)User initiation
+###
+|User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
+|---------------|-----------|------------------------|---------------------------|---------------------------|
+|               |material   |                        |                           |                           |
+|               |data       |                        |                           |                           |
+|               |energy     |                        |                           |                           |
+|               |spatial    |                        |                           |                           | 
+
+
+
+
+1)User initiation
+###
+|User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
+|---------------|-----------|------------------------|---------------------------|---------------------------|
+|               |material   |                        |                           |                           |
+|               |data       |                        |                           |                           |
+|               |energy     |                        |                           |                           |
+|               |spatial    |                        |                           |                           | 
+
+
+
+
+
 
 
 
