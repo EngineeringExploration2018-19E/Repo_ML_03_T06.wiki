@@ -41,7 +41,7 @@ step 3: **Component Hierarchy**
 |----------------|--------|-----------|--------------|
 |1| safety| | | |
     |ease of use| | | |
-    portability| | | |
+    |portability| | | |
     |use of standard parts| | | |
     |cost| | | |
 |2| |safety| | | |
