@@ -99,3 +99,28 @@ PUGH CHART
 |Total| 0 | -4 |-11  | 11 |
 ##
 The best concept selected is -- Concept 4
+
+##
+**Justification**
+|design idea no.|objective|score given| justification|
+|----------------|--------|-----------|--------------|
+|1| safety|0 |datum | |
+|    |ease of use|0 |datum | |
+|   |portability|0 |datum | |
+|    |use of standard parts|0 |datum | |
+|    |cost|0 |datum | |
+|2|safety| 0| As both the missile launcher launches the ping pong ball with same speed. | |
+|    |ease of use|-7 | it is difficult to control as the wheels along side may stop| |
+|    |portability|8 | it can be easily moved | |
+|   |use of standard parts| -12|the maintance is such a way that the parts cannot be replaced. | |
+|   |cost|7 | the parts are easily available at less cost  | |
+|3| safety| 6| this is better than the second one, as there is noting that can stop the ping pong balls from getting launched | |
+|    |ease of use|-14 | it is more difficult to maintain the control system is too complicated. | |
+|   |portability| -8| it can be moved but a bit difficult as there is no wheels.| |
+|    |use of standard parts|12 | all the parts can be replaced easily. | |
+|    |cost|-7 | the things reqired are much so it may cost more than the budget | |
+|4|safety|0 | | |
+|    |ease of use|7 | | |
+|    |portability|-8 | | |
+|   |use of standard parts|6 | | |
+|   |cost|7 | | |
