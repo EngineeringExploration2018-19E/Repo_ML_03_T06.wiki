@@ -118,7 +118,7 @@ The best concept selected is -- Concept 4
 |    |ease of use|-14 | it is more difficult to maintain the control system is too complicated. | |
 |   |portability| -8| it can be moved but a bit difficult as there is no wheels.| |
 |    |use of standard parts|12 | all the parts can be replaced easily. | |
-|    |cost|-7 | the things reqired are much so it may cost more than the budget | |
+|    |cost|-7 | the things required are much so it may cost more than the budget | |
 |4|safety|0 | | |
 |    |ease of use|7 | | |
 |    |portability|-8 | | |
