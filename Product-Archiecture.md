@@ -39,12 +39,12 @@ step 3: **Component Hierarchy**
 
 |design idea no.|objective|score given| justification|
 |----------------|--------|-----------|--------------|
-|1| safety|0 | | |
-|    |ease of use|0 | | |
-|   |portability|0 | | |
-|    |use of standard parts|0 | | |
-|    |cost|0 | | |
-|2|safety| 0| | |
+|1| safety|0 |datum | |
+|    |ease of use|0 |datum | |
+|   |portability|0 |datum | |
+|    |use of standard parts|0 |datum | |
+|    |cost|0 |datum | |
+|2|safety| 0| we cannot stop the missile once it gets to launch the missile | |
 |    |ease of use|-7 | | |
 |    |portability|8 | | |
 |   |use of standard parts| -12| | |
