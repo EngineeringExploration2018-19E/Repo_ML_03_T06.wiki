@@ -90,11 +90,12 @@ PUGH CHART
 |objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
 |Safety|datum|(0)|  datum| + |
-|Portability| datum |(-)| datum | + |
-|use of Standard parts| datum| (-) |datum  | - |
-|cost|datum|+  | datum|+|
-|+Score| | |   |  |
-|-Score|  |  |  |  |
-|Total|  |  |  |  |
+|ease of use|datum|(-)|(--)| +|
+|Portability| datum |(+)| (-) | - |
+|use of Standard parts| datum| -- |++  | + |
+|cost|datum|+ | -|+|
+|+Score|0 | 15 | 18| 19 |
+|-Score| 0 | 19 |29  | -8 |
+|Total| 0 | -4 |-11  | 11 |
 ##
-The best concept selected is 
+The best concept selected is -- Concept 4
