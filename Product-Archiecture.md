@@ -47,7 +47,7 @@ step 3: **Component Hierarchy**
 |               |spatial    |                        |                           |                           | 
 
 
-1)Launching of ping pong ball
+3)Launching of ping pong ball
 ###
 |Launching of ping pong ball|   |User initiation|Movement of the Launcher|Reloading of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
@@ -59,9 +59,9 @@ step 3: **Component Hierarchy**
 
 
 
-1)User initiation
+4)Reloading of ping pong ball
 ###
-|User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
+|Reloading of ping pong ball|        |User initiation|Movement of the Launcher|Launching of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
 |               |material   |                        |                           |                           |
 |               |data       |                        |                           |                           |
