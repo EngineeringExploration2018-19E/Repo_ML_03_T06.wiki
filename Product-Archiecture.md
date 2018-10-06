@@ -40,12 +40,12 @@ step 3: **Component Hierarchy**
 |design idea no.|objective|score given| justification|
 |----------------|--------|-----------|--------------|
 |1| safety| | | |
-    ease of use| | | |
+    |ease of use| | | |
     portability| | | |
-    use of standard parts| | | |
-    cost| | | |
-|2| safety| | | |
-    ease of use| | | |
-    portability| | | |
-    use of standard parts| | | |
-    cost| | | |
+    |use of standard parts| | | |
+    |cost| | | |
+|2| |safety| | | |
+    |ease of use| | | |
+    |portability| | | |
+    |use of standard parts| | | |
+    |cost| | | |
