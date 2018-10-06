@@ -19,9 +19,22 @@ step 3: **Component Hierarchy**
 ![component hierarchy](![screenshot 63](https://user-images.githubusercontent.com/42517941/46307745-651e7180-c5d5-11e8-90aa-8d79ae84e2f1.png))
 
 
-##
-**List of sub system**
-*  
+
+## List of sub-systems
+1)User initiation
+2)Movement of missile launcher
+3)Launching of ping pong ball
+4)Reloading of ping pong ball
+
+## Interaction between sub-systems
+1)User initiation
+###
+|User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
+|---------------|-----------|------------------------|---------------------------|---------------------------|
+|               |material   |                        |                           |                           |
+|               |data       |                        |                           |                           |
+|               |energy     |                        |                           |                           |
+|               |spatial    |                        |                           |                           | 
 
 
 
