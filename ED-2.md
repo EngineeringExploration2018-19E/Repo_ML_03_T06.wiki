@@ -76,9 +76,9 @@ Task 2.7: **In the above table draw the selection path showing the concepts Draw
 ##
 Assign the weightage for the standard objective
 ###
-|objectives|weitage|
+|objectives|weightage|
 |----------|-------|
-|Safety|8|
+|Safety|6|
 |Ease of use|7|
 |Portability|8|
 |Use of standard parts|6|
@@ -89,10 +89,10 @@ PUGH CHART
 ###
 |objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety| (-)|(0)|  datum| + |
-|Portability| 0 |(-)| datum | + |
-|use of Standard parts| -| (-) |datum  | - |
-|cost| +|+  | datum|+|
+|Safety|datum|(0)|  datum| + |
+|Portability| datum |(-)| datum | + |
+|use of Standard parts| datum| (-) |datum  | - |
+|cost|datum|+  | datum|+|
 |+Score| | |   |  |
 |-Score|  |  |  |  |
 |Total|  |  |  |  |
