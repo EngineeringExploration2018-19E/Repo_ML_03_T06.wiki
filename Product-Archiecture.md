@@ -39,3 +39,4 @@ step 3: **Component Hierarchy**
 
 |design idea no.|objective|score given| justification|
 |----------------|--------|-----------|--------------|
+|1| safety| | | |
