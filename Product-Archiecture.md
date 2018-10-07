@@ -35,28 +35,28 @@ step 3: **Component Hierarchy**
 ###
 |User initiation|           |Movement of the Launcher|Launching of ping pong ball|Reloading of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
-|               |material   |                        |                           |                           |
-|               |data       |                        |                           |                           |
-|               |energy     |                        |                           |                           |
+|               |material   |          0             |             0             |              1            |
+|               |data       |          1             |             1             |              1            |
+|               |energy     |          1             |             1             |              1            |
 |               |spatial    |                        |                           |                           | 
 
 2)Movement of launcher
 ###
 |Movement of launcher|        |User initiation         |Launching of ping pong ball|Reloading of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
-|               |material   |                        |                           |                           |
-|               |data       |                        |                           |                           |
-|               |energy     |                        |                           |                           |
+|               |material   |            0           |             0             |             0             |
+|               |data       |            0           |             0             |             0             |
+|               |energy     |            1           |             0             |             0             |
 |               |spatial    |                        |                           |                           | 
 
 
 3)Launching of ping pong ball
 ###
-|Launching of ping pong ball|   |User initiation|Movement of the Launcher|Reloading of ping pong ball|
+|Launching of ping pong ball| |User initiation       |Movement of the Launcher   |Reloading of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
-|               |material   |                        |                           |                           |
-|               |data       |                        |                           |                           |
-|               |energy     |                        |                           |                           |
+|               |material   |          1             |            0              |             0             |
+|               |data       |          1             |            0              |             0             |
+|               |energy     |          1             |            0              |             0             |
 |               |spatial    |                        |                           |                           | 
 
 
@@ -64,17 +64,17 @@ step 3: **Component Hierarchy**
 
 4)Reloading of ping pong ball
 ###
-|Reloading of ping pong ball|        |User initiation|Movement of the Launcher|Launching of ping pong ball|
+|Reloading of ping pong ball| |User initiation       |Movement of the Launcher   |Launching of ping pong ball|
 |---------------|-----------|------------------------|---------------------------|---------------------------|
-|               |material   |                        |                           |                           |
-|               |data       |                        |                           |                           |
-|               |energy     |                        |                           |                           |
+|               |material   |          1             |            0              |            0              |
+|               |data       |          1             |            0              |            0              |
+|               |energy     |          1             |            0              |            0              |
 |               |spatial    |                        |                           |                           | 
 
-## Clustering
 
 
 ## Geometric layout
+
 
 
 
