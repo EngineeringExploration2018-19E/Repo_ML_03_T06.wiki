@@ -121,7 +121,7 @@ The best concept selected is -- Concept 4
 |    |use of standard parts|12 | all the parts can be replaced easily. | |
 |    |cost|-7 | the things required are much so it may cost more than the budget | |
 |4|safety|0 |As both the missile launcher launches the ping pong ball with same speed. | |
-|    |ease of use|7 | | |
+|    |ease of use|7 |it is easy to use and control | |
 |    |portability|-8 | | |
 |   |use of standard parts|6 | | |
 |   |cost|7 | | |
