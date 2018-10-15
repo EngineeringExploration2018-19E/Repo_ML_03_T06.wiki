@@ -89,9 +89,9 @@ PUGH CHART
 ###
 |objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|-------------|-------------|-------------|-------------|
-|Safety|datum|(0)|  datum| + |
-|ease of use|datum|(-)|(--)| +|
-|Portability| datum |(+)| (-) | - |
+|Safety|datum|0|  +| + |
+|ease of use|datum|-|--| +|
+|Portability| datum |+| - | - |
 |use of Standard parts| datum| -- |++  | + |
 |cost|datum|+ | -|+|
 |+Score|0 | 15 | 18| 19 |
