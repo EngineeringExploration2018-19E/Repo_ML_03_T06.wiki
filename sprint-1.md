@@ -5,4 +5,6 @@
 
 ##
 **flow chart**
-![flow chart](![screenshot 79](https://user-images.githubusercontent.com/42517941/46935766-ce908c80-d079-11e8-9ca8-6b48ac77efea.png))
+###
+|s.no|materials with which the part is made up of|part name|description about the parts| quantity required|fabrication process if needed|
+|-----|-----|-----|-----|-----|-----|
