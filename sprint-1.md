@@ -7,5 +7,4 @@
 **flow chart**
 ###
 |s.no|Material with which the parts is made up|parts name|Description about parts |Quantity required|Fabrication process if needed|
-
-|----|-------------|-------------|-------------|-------------|------------|
+|----|----|----|----|----|----|
