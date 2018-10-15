@@ -120,7 +120,7 @@ The best concept selected is -- Concept 4
 |   |portability| -8| it can be moved but a bit difficult as there is no wheels.| |
 |    |use of standard parts|12 | all the parts can be replaced easily. | |
 |    |cost|-7 | the things required are much so it may cost more than the budget | |
-|4|safety|0 | | |
+|4|safety|0 |As both the missile launcher launches the ping pong ball with same speed. | |
 |    |ease of use|7 | | |
 |    |portability|-8 | | |
 |   |use of standard parts|6 | | |
