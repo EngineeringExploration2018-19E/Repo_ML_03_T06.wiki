@@ -92,5 +92,3 @@ step 3: **Component Hierarchy**
 
 
 
-
-
