@@ -15,4 +15,4 @@ missile launchers are the vehicles used to launch guided missiles or unguided ro
 This missile launches 6 balls one after the other.The launching mechanism is done by spring mechanism.It moves in all direction and this is achieved by fixing dc motors.
     
 
-Arduino is the software used to store program in arduino UNO. Bluetooth is the device used to control the movement of the launcher.
+Arduino is the software used to store program in arduino mega 2560. Bluetooth is the device used to control the movement of the launcher.
